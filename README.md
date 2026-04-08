@@ -47,9 +47,9 @@ cd e-commerce<br>
 Install dependencies<br>
 npm install<br>
 Run the project<br>
-npm start<br>
+npm run dev<br>
 Open in browser<br>
-http://localhost:3000<br>
+http://localhost:5173<br>
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
